@@ -149,11 +149,12 @@ namespace MNet.LTSQL
                 //是否参数化
                 if (ctx.UseParameter)
                 {
-                    if (!t.ParameterName.StartsWith('@'))
-                        ctx.Writer.Write('@');
+                    //if (!t.ParameterName.StartsWith('@'))
+                    //    ctx.Writer.Write('@');
 
-                    ctx.Writer.Write(t.ParameterName);
-                    ctx.AddParameter(t.ParameterName, t.Value);
+                    string p = ctx.SqlParameterFormat(t.ParameterName, ctx);
+                    ctx.Writer.Write(p);
+                    ctx.AddParameter(p, t.Value);
                 }
                 else
                 {
@@ -443,7 +444,7 @@ namespace MNet.LTSQL
         /// </summary>
         /// <param name="token"></param>
         /// <param name="context"></param>
-        public void Build(LTSQLToken token, SqlBuilderOptions context)   
+        public void Build(LTSQLToken token, SqlBuilderOptions context)
         {
             SqlWriterContext writerCxt = new SqlWriterContext();
             writerCxt.DbType = context.DbType;
@@ -453,6 +454,7 @@ namespace MNet.LTSQL
             writerCxt.Writer = (context.SqlWriterFactory ?? (() => new LTSQLWriter(false, null)))();
             writerCxt.Obj2SqlPart = context.Obj2SqlPart ?? ((obj, ctx) => DbUtils.ToSqlPart(obj, ctx.DbType));
             writerCxt.SqlKeyWordEscape = context.SqlKeyWordEscape ?? ((t, ctx) => DbUtils.Escape(t, ctx.DbType));
+            writerCxt.SqlParameterFormat = context.SqlParameterFormat ?? ((t, ctx) => DbUtils.FmtSqlArg(t, ctx.DbType));
 
             this.Next(token, writerCxt);
 

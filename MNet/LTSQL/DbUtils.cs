@@ -39,5 +39,15 @@ namespace MNet.LTSQL
             else
                 return ob.ToString();
         }
+
+        public static string FmtSqlArg(string parameterName, DbTypes dbType)
+        {
+            return dbType switch
+            {
+                DbTypes.Oracle | DbTypes.PGSQL => $":{parameterName}",
+                DbTypes.MSSQL | DbTypes.MySQL | DbTypes.SQLLite => $"@{parameterName}",
+                _ => $"@{parameterName}"
+            };
+        }
     }
 }
