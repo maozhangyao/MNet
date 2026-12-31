@@ -15,6 +15,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnitTestModel", "UnitTestMo
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DapperQ", "DapperQ\DapperQ.csproj", "{7EAE7723-1FBC-409C-AB72-5BEBBF6AC69A}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LTSQL", "LTSQL\LTSQL.csproj", "{721F96B7-5071-41FD-B714-3E12714EB4AB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -85,6 +87,18 @@ Global
 		{7EAE7723-1FBC-409C-AB72-5BEBBF6AC69A}.Release|x64.Build.0 = Release|Any CPU
 		{7EAE7723-1FBC-409C-AB72-5BEBBF6AC69A}.Release|x86.ActiveCfg = Release|Any CPU
 		{7EAE7723-1FBC-409C-AB72-5BEBBF6AC69A}.Release|x86.Build.0 = Release|Any CPU
+		{721F96B7-5071-41FD-B714-3E12714EB4AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{721F96B7-5071-41FD-B714-3E12714EB4AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{721F96B7-5071-41FD-B714-3E12714EB4AB}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{721F96B7-5071-41FD-B714-3E12714EB4AB}.Debug|x64.Build.0 = Debug|Any CPU
+		{721F96B7-5071-41FD-B714-3E12714EB4AB}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{721F96B7-5071-41FD-B714-3E12714EB4AB}.Debug|x86.Build.0 = Debug|Any CPU
+		{721F96B7-5071-41FD-B714-3E12714EB4AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{721F96B7-5071-41FD-B714-3E12714EB4AB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{721F96B7-5071-41FD-B714-3E12714EB4AB}.Release|x64.ActiveCfg = Release|Any CPU
+		{721F96B7-5071-41FD-B714-3E12714EB4AB}.Release|x64.Build.0 = Release|Any CPU
+		{721F96B7-5071-41FD-B714-3E12714EB4AB}.Release|x86.ActiveCfg = Release|Any CPU
+		{721F96B7-5071-41FD-B714-3E12714EB4AB}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
